@@ -1,0 +1,10 @@
+# .gitignore
+public/
+resources/
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+node_modules/
+npm-debug.log
+hugo_stats.json

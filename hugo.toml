@@ -1,0 +1,208 @@
+baseURL = "https://dl.ouaisfi.eu/biologia/"
+languageCode = "fr"
+title = "biologia"
+theme = "FixIt"
+enableEmoji = true
+defaultContentLanguage = "fr"
+
+[params]
+  description = "Blog d'humeurs auto-bio-logico-graphiques · assisté par IA"
+  defaultTheme = "light"
+  dateFormat = "02 Jan 2006"
+  version = "0.2.X"
+  fingerprint = ""
+  gitRepo = ""
+  
+  # Active le switch de thème
+  [params.app]
+    noFavicon = false
+    svgFavicon = ""
+    themeColor = "#7cb47c"
+    msapplicationTileColor = "#7cb47c"
+    iconColor = "#7cb47c"
+
+  [params.author]
+    name = "Walt"
+    link = "https://dl.ouaisfi.eu/"
+    avatarURL = "https://dl.ouaisfi.eu/images/persos/walt.png"
+
+  # SEO optimisé
+  [params.seo]
+    image = "https://dl.ouaisfi.eu/images/persos/walt.png"
+    thumbnailUrl = "https://dl.ouaisfi.eu/biologia/screenshot.png"
+
+  # Configuration page d'accueil
+  [params.home]
+    rss = 10
+    [params.home.profile]
+      enable = true
+      title = "biologia"
+      subtitle = "Blog d'humeurs auto-bio-logico-graphiques · assisté par IA"
+      typeit = true
+      social = true
+      gravatarEmail = ""
+      avatarURL = "https://dl.ouaisfi.eu/images/persos/walt.png"
+    [params.home.posts]
+      enable = true
+      paginate = 10
+      imagePreview = true
+      defaultHiddenFromHomePage = false
+
+  # TypeIt animation
+  [params.typeit]
+    speed = 60
+    cursorSpeed = 1000
+    cursorChar = "|"
+    duration = -1
+
+  # Social
+  [params.social]
+    GitHub = ""
+    Twitter = ""
+    Email = ""
+    RSS = true
+
+  # Optimisations page
+  [params.page]
+    hiddenFromHomePage = false
+    hiddenFromSearch = false
+    twemoji = false
+    lightgallery = false
+    ruby = false
+    fraction = false
+    fontawesome = true
+    linkToMarkdown = false
+    rssFullText = false
+    [params.page.seo]
+      images = []
+      publisher = ""
+
+  # Header
+  [params.header]
+    desktopMode = "fixed"
+    mobileMode = "auto"
+    [params.header.title]
+      logo = ""
+      name = "biologia"
+      pre = ""
+      post = ""
+      typeit = false
+
+  # Footer
+  [params.footer]
+    enable = true
+    custom = ''
+    hugo = false
+    copyright = true
+    author = true
+    since = 2024
+    icp = ""
+    license = ''
+
+  # Section
+  [params.section]
+    paginate = 20
+    dateFormat = "02-01"
+    rss = 10
+
+  # List
+  [params.list]
+    paginate = 20
+    dateFormat = "02-01"
+    rss = 10
+
+  # Analytics (désactivé pour performance)
+  [params.analytics]
+    enable = false
+
+  # CDN
+  [params.cdn]
+    data = ""
+
+  # Compatibilité
+  [params.compatibility]
+    polyfill = false
+    objectFit = false
+
+[menu]
+  [[menu.main]]
+    name = "Accueil"
+    url = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "À propos"
+    url = "/about/"
+    weight = 2
+
+  [[menu.main]]
+    name = "Archives"
+    url = "/posts/"
+    weight = 3
+
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 4
+
+  [[menu.main]]
+    name = "Catégories"
+    url = "/categories/"
+    weight = 5
+
+# Optimisations de build
+[minify]
+  disableCSS = false
+  disableHTML = false
+  disableJS = false
+  disableJSON = false
+  disableSVG = false
+  disableXML = false
+  minifyOutput = true
+  [minify.tdewolff]
+    [minify.tdewolff.css]
+      keepCSS2 = true
+      precision = 1
+    [minify.tdewolff.html]
+      keepComments = false
+      keepConditionalComments = true
+      keepDefaultAttrVals = true
+      keepDocumentTags = true
+      keepEndTags = true
+      keepQuotes = false
+      keepWhitespace = false
+    [minify.tdewolff.js]
+      keepVarNames = false
+      precision = 1
+    [minify.tdewolff.json]
+      precision = 0
+    [minify.tdewolff.svg]
+      precision = 1
+    [minify.tdewolff.xml]
+      keepWhitespace = false
+
+# Formats de sortie
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# Permaliens
+[permalinks]
+  posts = "/posts/:year/:month/:slug/"
+
+# Optimisation des images
+[imaging]
+  resampleFilter = "lanczos"
+  quality = 85
+  anchor = "smart"
+
+# Taxonomies
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
+
+# Paramètres de build
+[build]
+  noJSConfigInAssets = true
+  useResourceCacheWhen = "fallback"
+  writeStats = false

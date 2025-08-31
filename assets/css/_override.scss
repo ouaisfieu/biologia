@@ -1,0 +1,75 @@
+/* TEXTE UNIQUEMENT — LILAS + VERT — LIGHT & DARK */
+
+/* ===================== LIGHT ===================== */
+html:not(.dark),
+[data-theme="light"] {
+  body,
+  .content, .single, .page, .post, .post-content,
+  .posts-section, .archive, .widget, .summary-content,
+  p, li, dl, dt, dd, blockquote, figcaption, small,
+  .post-meta, .post-info, .post-footer,
+  .home-subtitle,
+  .toc, .toc .toc-content,
+  .footer, .footer .footer-line,
+  #header-desktop, #header-mobile { color: #1f2328; }
+
+  h1, h2, h3, h4, h5, h6,
+  .single-title, .heading-element, .articles-title { color: #7a63d9; }
+
+  a, .menu-link, .post-meta a, .post-footer a,
+  .toc a, .summary-title a, .breadcrumb a, .author, .heading-mark, .link-to-vscode { color: #7a63d9; }
+  a:hover, .menu-link:hover, .post-meta a:hover, .post-footer a:hover,
+  .toc a:hover, .summary-title a:hover, .breadcrumb a:hover, .author:hover, .heading-mark:hover, .link-to-vscode:hover { color: #c3a8ff; }
+  a:visited, .summary-title a:visited { color: #6c58c0; }
+
+  strong, b, em,
+  p code, li code, td code, figcaption code,
+  .toc-title { color: #2f7a58; }
+
+  .summary-footer, .post-info .post-info-line,
+  .footer .copyright, .footer .powered { color: #4b5563; }
+}
+
+/* ===================== DARK ===================== */
+html.dark,
+[data-theme="dark"] {
+  body,
+  .content, .single, .page, .post, .post-content,
+  .posts-section, .archive, .widget, .summary-content,
+  p, li, dl, dt, dd, blockquote, figcaption, small,
+  .post-meta, .post-info, .post-footer,
+  .home-subtitle,
+  .toc, .toc .toc-content,
+  .footer, .footer .footer-line,
+  #header-desktop, #header-mobile { color: #39ff14 !important; }
+
+  h1, h2, h3, h4, h5, h6,
+  .single-title, .heading-element, .articles-title, .toc-title { color: #c3a8ff !important; }
+
+  a, .menu-link, .post-meta a, .post-footer a,
+  .toc a, .summary-title a, .breadcrumb a, .author, .heading-mark, .link-to-vscode { color: #c3a8ff !important; }
+  a:hover, .menu-link:hover, .post-meta a:hover, .post-footer a:hover,
+  .toc a:hover, .summary-title a:hover, .breadcrumb a:hover, .author:hover, .heading-mark:hover, .link-to-vscode:hover { color: #e5d9ff !important; }
+  a:visited, .summary-title a:visited { color: #bda7ff !important; }
+
+  strong, b, em, p code, li code, td code, figcaption code { color: #39ff14 !important; }
+
+  .post-meta i, .post-info i, .footer i,
+  .menu .fa, .toc .toc-icon, .heading-mark svg {
+    color: #c3a8ff !important; fill: #c3a8ff !important;
+  }
+}
+
+/* ===================== FIX: cartes non-blanches en DARK ===================== */
+/* On NE change PAS le texte. On enlève juste le fond blanc forcé. */
+html.dark .summary,
+[data-theme="dark"] .summary {
+  background: #15181c !important;   /* fond carte sombre */
+  border-color: #1f2630 !important;  /* bordure discrète */
+}
+/* (optionnel) éviter un flash au survol, sans toucher au texte) */
+html.dark .summary:hover,
+[data-theme="dark"] .summary:hover {
+  background: #1a1f26 !important;
+  border-color: #2a3340 !important;
+}
